@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator Nilai Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Kalkulator Nilai KHS</h1>
+    <table id="nilaiTable">
+      <thead>
+        <tr>
+          <th>No</th>
+          <th>Nama Mata Kuliah</th>
+          <th>SKS</th>
+          <th>Nilai</th>
+          <th>Mutu (Otomatis)</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+        <tr>
+          <td>1</td>
+          <td><input type="text" value="PENGANTAR APLIKASI KOMPUTER"></td>
+          <td><input type="number" value="2" min="1" class="sks"></td>
+          <td>
+            <select class="nilai">
+              <option value="A">A</option>
+              <option value="A-">A-</option>
+              <option value="B+">B+</option>
+              <option value="B">B</option>
+              <option value="C+">C+</option>
+              <option value="C">C</option>
+              <option value="D">D</option>
+              <option value="E">E</option>
+            </select>
+          </td>
+          <td class="mutu">0.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="controls">
+      <button onclick="tambahBaris()">+ Tambah Mata Kuliah</button>
+      <button onclick="hitungIPS()">Hitung IPS</button>
+    </div>
+
+    <div id="hasil">
+      <h3>Total SKS: <span id="totalSKS">0</span></h3>
+      <h3>Total Mutu: <span id="totalMutu">0.00</span></h3>
+      <h2>IPS: <span id="ips">0.00</span></h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
